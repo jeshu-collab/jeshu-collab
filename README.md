@@ -4,7 +4,7 @@ I am a student at Vellore Institute of Technology, AP, with a strong passion for
 
 - 🔭 **I’m currently working on:** Expanding my portfolio with scalable web applications and desktop tools. 
 - 🌱 **I’m currently learning:** Advanced web development frameworks and UI/UX design to complement my background in video and photo editing.
-- 👯 **I’m looking to collaborate on:** Hackathons, game jams, and open-source projects! I thrive in fast-paced team environments and enjoy setting up collaborative workspaces to tackle complex backend architecture challenges.
+- 👯 **I’m looking to collaborate on:** Hackathons, game jams, and open-source projects!
 
 ### 🛠️ Technologies & Tools
 * **Languages:** JavaScript, HTML, CSS
