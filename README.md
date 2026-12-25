@@ -66,18 +66,10 @@ I'm interested in understanding how intelligent systems work and turning that kn
 ### `~/activity`
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=jeshu-collab&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;title_color=9ed5bd&amp;text_color=e8e6d8&amp;icon_color=9ed5bd">
-    <img width="48%" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=jeshu-collab&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;title_color=377e72&amp;text_color=233e3a&amp;icon_color=377e72">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=jeshu-collab&amp;layout=compact&amp;theme=transparent&amp;hide_border=true&amp;title_color=9ed5bd&amp;text_color=e8e6d8">
-    <img width="40%" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeshu-collab&amp;layout=compact&amp;theme=transparent&amp;hide_border=true&amp;title_color=377e72&amp;text_color=233e3a">
-  </picture>
-  <br>
   <a href="https://github.com/jeshu-collab">
     <img width="75%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=jeshu-collab&amp;theme=github-dark-blue&amp;hide_border=true">
   </a>
+  <p><a href="https://github.com/jeshu-collab#user-activity-overview">Contribution history</a> · <a href="https://github.com/jeshu-collab?tab=repositories">Explore repositories</a></p>
 </div>
 
 ---
