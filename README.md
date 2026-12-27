@@ -11,6 +11,7 @@
   <a href="https://jeshu.dev"><img alt="Website" src="https://img.shields.io/badge/Website-18181b?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white"></a>
   <a href="https://www.linkedin.com/in/jaswanthsaikumar"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"></a>
   <a href="https://github.com/jeshu-collab?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-24292f?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+  <p><img src="https://komarev.com/ghpvc/?username=jeshu-collab&amp;label=Profile+views&amp;color=0969DA&amp;style=flat-square" alt="Profile views"></p>
 </div>
 
 ---
